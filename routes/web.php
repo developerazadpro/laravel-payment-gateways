@@ -20,7 +20,7 @@ Route::middleware('auth')->group(function () {
 
 ## Paypal
 Route::get('/paypal', [PayPalPaymentController::class, 'index'])->name('gateways.paypal.index');
-Route::get('/paypal/checkout', [PayPalPaymentController::class, 'createTransaction'])->name('paypal.checkout');
+Route::get('/paypal/payment', [PayPalPaymentController::class, 'createTransaction'])->name('paypal.payment');
 Route::get('/paypal/success', [PayPalPaymentController::class, 'successTransaction'])->name('paypal.success');
 Route::get('/paypal/cancel', [PayPalPaymentController::class, 'cancelTransaction'])->name('paypal.cancel');
 

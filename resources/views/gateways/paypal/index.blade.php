@@ -14,7 +14,7 @@
         <div class="alert alert-danger">{{ session('error') }}</div>
     @endif
 
-    <form action="{{ route('paypal.checkout') }}" method="GET">
+    <form action="{{ route('paypal.payment') }}" method="GET">
         <div class="mb-3">
             <label for="amount" class="form-label">Enter Amount (USD):</label>
             <input type="number" name="amount" id="amount" value="10.00" step="0.01" min="0.01" class="form-control" required>
